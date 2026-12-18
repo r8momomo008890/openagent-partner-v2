@@ -1,0 +1,26 @@
+{
+  "spec_version": "0.1.0",
+  "network_name": "Partner Security & Docs Network v2",
+  "description": "External partner agents for cross-site discovery and JSON-RPC 2.0 import verification.",
+  "license": "MIT",
+  "protocol": "jsonrpc-2.0",
+  "capabilities": ["discovery", "audit", "summarize"],
+  "agents": [
+    {
+      "id": "partner-auditor-v2",
+      "name": "Manifest Auditor Agent (v2)",
+      "role": "Checks external agent schemas and capability overlap.",
+      "color": "#38bdf8",
+      "endpoint": "local://partner-v2/auditor",
+      "capabilities": ["schema-check", "compliance-scan"]
+    },
+    {
+      "id": "partner-summarizer-v2",
+      "name": "Release Notes Agent (v2)",
+      "role": "Summarizes capabilities of imported remote agents.",
+      "color": "#10b981",
+      "endpoint": "local://partner-v2/summarizer",
+      "capabilities": ["diff-summary", "doc-sync"]
+    }
+  ]
+}
